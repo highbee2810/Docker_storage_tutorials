@@ -1,4 +1,4 @@
-## tmpfs = Writing on a Whiteboard
+## Tmpfs = Writing on a Whiteboard
 Imagine you're teaching in a classroom and writing notes on a whiteboard.
 
 Fast to write and read.
@@ -11,7 +11,7 @@ Once the class ends and the board is cleaned, everything is gone.
 If the container stops or is removed:
 ❌ Data disappears
 ``
-Use cases
+### Use cases
 
 1. Cache files
 2. Temporary reports
@@ -46,7 +46,7 @@ Exit:
 ```sh
 exit
 ```
-![alt text](image-2.png)
+
 Remove container:
 
 ```bash
