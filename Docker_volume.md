@@ -26,7 +26,7 @@ Create volume:
 ```bash
 docker volume create notes-volume
 ```
-![alt text](image.png)
+
 
 Run container:
 
