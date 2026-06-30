@@ -31,7 +31,7 @@ run this command to launch an alpine container in interactive mode, the name of 
 ```bash
 docker run -it --name notes alpine sh
 ```
-![alpine_container](image.png)
+![alt text](image-1.png)
 
 Inside the container:
 
@@ -39,7 +39,7 @@ Inside the container:
 echo "My first note" > notes.txt
 cat notes.txt
 ```
-![textsaved](image-1.png)
+![alt text](image-1i.png)
 
 Exit:
 
@@ -61,7 +61,8 @@ Check file:
 ```
 cat notes.txt
 ```
-![can't find note](image-3.png)
+![alt text](image-3.png)
+
 ### Observation
 
 ✅ File is gone.
