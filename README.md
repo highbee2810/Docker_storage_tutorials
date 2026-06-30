@@ -1,9 +1,9 @@
 # Docker storage types
-## there are three major types of storage available on docker
+## There are three major types of storage available on docker
 
-* 1. TMPFS storage
-* 2. Bind mount
-* 3. Docker Volume
+* TMPFS storage
+* Bind mount
+* Docker Volume
 ![alt text](Gemini_Generated_Image_27zlj627zlj627zl.png)
 
 1. [TMPFS (Temporary Memory)](Tmpfs.md)
