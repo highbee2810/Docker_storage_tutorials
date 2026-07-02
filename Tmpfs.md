@@ -63,6 +63,25 @@ cat notes.txt
 ```
 ![alt text](image-3.png)
 
+
+### The above is writable layer
+To create a TMPFS mount
+
+```
+docker run -it \
+--name tmpfs-demo \
+--tmpfs /app/cache \
+alpine sh
+```
+Docker creates
+
+/app/cache
+inside the container.
+
+But unlike normal folders,
+
+everything inside it lives only in RAM.
+
 ### Observation
 
 ✅ File is gone.
